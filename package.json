@@ -1,0 +1,21 @@
+{
+  "name": "quantpulse",
+  "version": "1.0.0",
+  "description": "Empirical Quantitative Forecasting & Multi-Horizon Backtesting Engine",
+  "main": "src/index.mjs",
+  "type": "module",
+  "scripts": {
+    "test": "node --test test/*.test.mjs"
+  },
+  "keywords": [
+    "quant",
+    "forecasting",
+    "backtest",
+    "prediction-markets",
+    "brier-score",
+    "calibration",
+    "kelly-criterion"
+  ],
+  "author": "@arjun",
+  "license": "MIT"
+}
